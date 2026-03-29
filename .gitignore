@@ -1,0 +1,28 @@
+# 数据和中间结果
+data/
+logs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.npz
+*.npy
+
+# Python 常见
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 其他
+*.log
+daic_env/
+run/

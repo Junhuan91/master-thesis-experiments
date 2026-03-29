@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":2},"_runtime":2,"epoch":30,"train_loss":0.8664582148194313,"dev_macro_f1":0.6177347242921014,"dev_auc":0.6747572815533981,"_timestamp":1.7730693103778598e+09,"_step":29}

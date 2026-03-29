@@ -1,0 +1,64 @@
+_wandb:
+    value:
+        cli_version: 0.25.0
+        e:
+            to7vtr95vrs6llbklrw3z7ycc0lwpxh3:
+                codePath: scripts/text_roberta_classifier_advanced.py
+                codePathLocal: text_roberta_classifier_advanced.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "421606629376"
+                        used: "93620269056"
+                email: junhuantan91@gmail.com
+                executable: /usr/bin/python3
+                git:
+                    commit: 94340d9de8d6cb963f60cc02851218380d99f1e4
+                    remote: https://github.com/Junhuan91/daicwoz_participant.git
+                gpu: NVIDIA GeForce RTX 3060
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3584
+                      memoryTotal: "12884901888"
+                      name: NVIDIA GeForce RTX 3060
+                      uuid: GPU-406fe412-0100-79ff-58e5-6c7e303dedbc
+                host: ocelot.e-technik.uni-ulm.de
+                memory:
+                    total: "134954917888"
+                os: Linux-5.15.0-171-generic-x86_64-with-glibc2.35
+                program: /nfs/scratch/jtan/daicwoz_participant1/scripts/text_roberta_classifier_advanced.py
+                python: CPython 3.10.12
+                root: /nfs/scratch/jtan/daicwoz_participant1/scripts
+                startedAt: "2026-03-09T15:15:06.210755Z"
+                writerId: to7vtr95vrs6llbklrw3z7ycc0lwpxh3
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 13
+                - 16
+            "4": 3.10.12
+            "5": 0.25.0
+            "12": 0.25.0
+            "13": linux-x86_64
+batch_size:
+    value: 64
+embedding_file:
+    value: ../run/text_segment_embeddings.pt
+epochs:
+    value: 30
+lr:
+    value: 0.0001
+model:
+    value: MLP

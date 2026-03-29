@@ -1,0 +1,40 @@
+{
+  "os":  "Linux-5.15.0-173-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.10.12",
+  "startedAt":  "2026-03-27T10:35:53.579782Z",
+  "program":  "/nfs/scratch/jtan/daicwoz_participant1/scripts/train_mlp_models.py",
+  "codePath":  "scripts/train_mlp_models.py",
+  "codePathLocal":  "train_mlp_models.py",
+  "git":  {
+    "remote":  "https://github.com/Junhuan91/daicwoz_participant.git",
+    "commit":  "94340d9de8d6cb963f60cc02851218380d99f1e4"
+  },
+  "email":  "junhuantan91@gmail.com",
+  "root":  "/nfs/scratch/jtan/daicwoz_participant1/scripts",
+  "host":  "ocelot.e-technik.uni-ulm.de",
+  "executable":  "/usr/bin/python3",
+  "cpu_count":  16,
+  "cpu_count_logical":  32,
+  "gpu":  "NVIDIA GeForce RTX 3060",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "421606629376",
+      "used":  "93880184832"
+    }
+  },
+  "memory":  {
+    "total":  "134954905600"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3060",
+      "memoryTotal":  "12884901888",
+      "cudaCores":  3584,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-406fe412-0100-79ff-58e5-6c7e303dedbc"
+    }
+  ],
+  "cudaVersion":  "13.2",
+  "writerId":  "o5c0986i4tb3vrbqtzb4pfnh3v4wz1fe"
+}
